@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./room-dark.png">
-  <img align="right" src="./room-light.png" width="198" hspace="55" alt="Dot drawing of my room: a desk, a server rack, a whiteboard, a golf bag and a barbell">
+  <img align="right" src="./room-light.png" width="198" hspace="55" alt="Dot drawing of my room: a desk, an office chair, a server rack, a whiteboard, a golf bag and a barbell">
 </picture>
 
 | Service | Status |
