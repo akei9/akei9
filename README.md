@@ -11,6 +11,6 @@
 | [sdd-starter](https://github.com/Vedoma/sdd-starter) | 🟢 Ideas in, specs out, CI keeps everyone honest |
 | [DailyScout](https://github.com/Vedoma/dailyscout) | 🟢 Reads everything, cites its sources |
 | [Ideas](https://www.invenbyte.com/blog) | 🟠 Over capacity |
-| Sleep | 🔴 Degraded since I became a father and GenAI exploded |
+| Sleep | 🔴 Degraded since GenAI exploded |
 
 \*Mostly. I'm Adrian, an SRE and builder from Warsaw. Incident reports at [invenbyte.com](https://www.invenbyte.com).
