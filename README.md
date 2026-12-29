@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./room-dark.png">
-  <img align="right" src="./room-light.png" width="198" alt="Dot drawing of my room: a desk, a server rack, a whiteboard, a golf bag and a barbell">
+  <img align="right" src="./room-light.png" width="198" hspace="55" alt="Dot drawing of my room: a desk, a server rack, a whiteboard, a golf bag and a barbell">
 </picture>
 
 | Service | Status |
@@ -13,4 +13,6 @@
 | [Ideas](https://www.invenbyte.com/blog) | 🟠 Over capacity |
 | Sleep | 🔴 Degraded since GenAI exploded |
 
-\*Mostly. I'm Adrian, an SRE and builder from Warsaw. Incident reports at [invenbyte.com](https://www.invenbyte.com).
+<sub>\*Mostly. Sleep is not covered by the SLA.</sub>
+
+I'm Adrian, an SRE and builder from Warsaw. Incident reports at [invenbyte.com](https://www.invenbyte.com).
