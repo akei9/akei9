@@ -8,7 +8,7 @@
 | Service | Status |
 |---|---|
 | [Arca](https://github.com/akei9/arca) | 🟢 Your passwords, one encrypted file, no accounts |
-| [sdd-starter](https://github.com/Vedoma/sdd-starter) | 🟢 Ideas in, specs out, CI keeps everyone honest |
+| [sdd-starter](https://github.com/Vedoma/sdd-starter) | 🟢 Ideas in, specs out, CI on guard |
 | [DailyScout](https://github.com/Vedoma/dailyscout) | 🟢 Reads everything, cites its sources |
 | [Ideas](https://www.invenbyte.com/blog) | 🟠 Over capacity |
 | Sleep | 🔴 Degraded since GenAI exploded |
